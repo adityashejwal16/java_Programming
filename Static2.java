@@ -1,20 +1,23 @@
 
-// Static block
+interface Calculator
+{
+    static int Addition(int A, int B)
+    {
+        return A + B;
+    }
+}
+
+class Aadi implements Calculator
+{}
 
 class Static2
 {
-    static 
+    public static void main(String A[])
     {
-        System.out.println("Inside 1st static");
-    }
-    
-    static
-    {
-        System.out.println("Inside 2nd static");
-    }
-    
-    public static void main(String A[]) 
-    {
-        System.out.println("Inside main");
+        int Result = 0;
+
+        Result = Calculator.Addition(10,20);
+        System.out.println(Result);
+
     }
 }
