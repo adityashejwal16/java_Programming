@@ -1,12 +1,5 @@
 import java.util.*;
 
-/* Suppose in collage there are 30 student
-   and only 15 student is pass 
-   there roll NO
-   15std are pass only 
-
-*/
-
 class Student 
 {
    void Display(int iTotalstd)
